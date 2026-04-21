@@ -1,0 +1,27 @@
+# Git folder (No need to copy repo history into the container)
+.git/
+.gitignore
+
+# Docker files (Don't need to copy the instructions into the container)
+Dockerfile
+.dockerignore
+
+# Virtual environments (Docker installs its own system-wide dependencies)
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Secrets (Extremely important! Pass these at runtime using `docker run --env-file`)
+.env
+.env.*
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
